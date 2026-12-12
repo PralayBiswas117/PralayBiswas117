@@ -7,12 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/PralayBiswas117">
-    <img src="https://komarev.com/ghpvc/?username=PralayBiswas117&label=Profile%20Views&color=blueviolet&style=flat-square" alt="Profile Views" />
-  </a>
-  <a href="https://github.com/PralayBiswas117?tab=followers">
-    <img src="https://img.shields.io/github/followers/PralayBiswas117?label=Followers&style=flat-square&color=blue" alt="GitHub Followers" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=PralayBiswas117&label=Profile%20Views&color=blueviolet&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/PralayBiswas117?label=Followers&style=flat-square&color=blue" alt="GitHub Followers" />
   <a href="https://github.com/PralayBiswas117?tab=repositories">
     <img src="https://img.shields.io/badge/Explore-My%20Repositories-181717?style=flat-square&logo=github" alt="Repositories" />
   </a>
@@ -22,70 +18,67 @@
 
 ## 🧑‍💻 About Me
 
-```yaml
-name: Pralay Biswas
-username: PralayBiswas117
-location: India
-role: Full Stack Developer
-interests:
-  - Web Development
-  - Data Structures & Algorithms
-  - Software Engineering
-  - Open Source
-currently_learning:
-  - Full Stack Development
-  - DSA
-fun_fact: "BOOK WORM 📚"
-```
-
-- 🔭 Working on **[National Level Land Governance Platform](https://land-gov-ai.vercel.app/)**
-- 🌱 Exploring Full Stack Development and Data Structures & Algorithms.
-- 💬 Ask me about Web Development and DSA.
-- 🎯 Focused on building practical, real-world applications.
-- 📚 Outside coding, I enjoy reading books and exploring new ideas.
+- 🔭 Currently working on **[National Level Land Governance Platform](https://land-gov-ai.vercel.app/)**
+- 🌱 Currently learning **Full Stack Development and Data Structures & Algorithms**
+- 💻 Interested in **Web Development, Software Engineering and Problem Solving**
+- 🎯 Goal: Build impactful real-world applications and contribute to Open Source.
+- 📚 Bookworm who loves exploring technology and new ideas.
+- ⚡ Fun fact: I believe consistency beats talent!
 
 ---
 
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/pralay-biswas">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://linkedin.com/in/pralay-biswas" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="35" width="45" />
   </a>
-  <a href="https://instagram.com/pr4l4xyz">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  &nbsp;&nbsp;
+  <a href="https://instagram.com/pr4l4xyz" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="35" width="45" />
   </a>
-  <a href="https://www.youtube.com/c/prolayeditz">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  &nbsp;&nbsp;
+  <a href="https://www.youtube.com/c/prolayeditz" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="35" width="45" />
   </a>
-  <a href="https://leetcode.com/pr4l4xyz/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  &nbsp;&nbsp;
+  <a href="https://leetcode.com/pr4l4xyz/" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="35" width="45" />
   </a>
+  &nbsp;&nbsp;
   <a href="mailto:biswasbasana9@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" height="35" width="45" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/PralayBiswas117" target="_blank">
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" height="35" width="45" />
   </a>
 </p>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
 
-### Languages
+### 💻 Programming Languages
+
 <p>
   <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" alt="Programming Languages" />
 </p>
 
-### Frontend Development
+### 🎨 Frontend Development
+
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" alt="Frontend Technologies" />
 </p>
 
-### Backend & Databases
+### ⚙️ Backend & Databases
+
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,django,mongodb,mysql,postgres,firebase" alt="Backend and Databases" />
 </p>
 
-### Developer Tools & Platforms
+### 🔧 Tools & Platforms
+
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker,aws,linux" alt="Developer Tools" />
 </p>
@@ -99,7 +92,10 @@ fun_fact: "BOOK WORM 📚"
     <td width="100%">
       <h3>🏛️ National Level Land Governance Platform</h3>
       <p>A platform focused on land governance and digital public services.</p>
-      <p><b>Live Demo:</b> <a href="https://land-gov-ai.vercel.app/">Visit Project ↗</a></p>
+      <p>
+        <b>🌐 Live Demo:</b>
+        <a href="https://land-gov-ai.vercel.app/">Visit Project ↗</a>
+      </p>
       <p><b>Focus:</b> Full Stack Development | Real-world Problem Solving</p>
     </td>
   </tr>
@@ -107,16 +103,17 @@ fun_fact: "BOOK WORM 📚"
 
 <p align="center">
   <a href="https://github.com/PralayBiswas117?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20More-My%20Repositories-blue?style=for-the-badge&logo=github" alt="Explore Repositories" />
+    <img src="https://img.shields.io/badge/Explore-More%20Projects-blue?style=for-the-badge&logo=github" alt="Explore More Projects" />
   </a>
 </p>
 
 ---
 
-## 📊 GitHub Analytics Dashboard
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="100%" src="./github-metrics.svg" alt="Pralay's GitHub Metrics Dashboard" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=PralayBiswas117&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PralayBiswas117&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
 </p>
 
 ---
@@ -145,7 +142,7 @@ fun_fact: "BOOK WORM 📚"
 
 ---
 
-## 💻 LeetCode
+## 💻 LeetCode Statistics
 
 <p align="center">
   <a href="https://leetcode.com/pr4l4xyz/">
@@ -157,16 +154,16 @@ fun_fact: "BOOK WORM 📚"
 
 ## 🎯 Current Goals
 
-- [ ] Strengthen Data Structures & Algorithms.
-- [ ] Build production-ready Full Stack applications.
-- [ ] Contribute to meaningful Open Source projects.
+- [ ] Master Data Structures & Algorithms.
+- [ ] Build advanced Full Stack applications.
+- [ ] Contribute to Open Source projects.
 - [ ] Improve problem-solving and coding consistency.
-- [ ] Explore System Design and scalable architecture.
+- [ ] Learn System Design and scalable architecture.
 
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Let's+build+something+awesome+together." alt="Footer Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Let's+build+something+awesome+together." alt="Footer Animation" />
 </p>
 
 <p align="center">
@@ -174,5 +171,5 @@ fun_fact: "BOOK WORM 📚"
 </p>
 
 <p align="center">
-  ⭐ <b>From <a href="https://github.com/PralayBiswas117">Pralay Biswas</a></b>
+  ⭐ From <a href="https://github.com/PralayBiswas117"><b>Pralay Biswas</b></a> — Thanks for visiting!
 </p>
